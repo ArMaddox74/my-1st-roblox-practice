@@ -1,8 +1,14 @@
-# Project place file
-/my-1st-roblox-practice.rbxlx
+# Roblox Studio
+*.rbxlx
+*.rbxl
 
-# Roblox Studio lock files
-/*.rbxlx.lock
-/*.rbxl.lock
+# Rojo
+*.lock
 
-sourcemap.json
+# Wally
+Packages/
+ServerPackages/
+
+# OS
+.DS_Store
+Thumbs.db
